@@ -36,3 +36,23 @@ Address Resolution Protocol (ARP, defined in RFC 826) maps IPv4 addresses to MAC
 
 ```bash
 sudo python3 arpguard.py
+```
+---
+
+Press Ctrl+C to stop monitoring cleanly.
+
+---
+
+## Scope & Limitations
+Host-Local Protection: Protects a single configured IP (the gateway) on the local host; it does not stop the attacker or protect other devices on the LAN.
+
+Static Trusted MAC: Relies on a manually configured trusted MAC address, so a legitimate router/gateway MAC change without updating TRUSTED_MAC would trigger an alert.
+
+Reactive Defense: Acts after forged ARP packets reach the host rather than blocking them at a switch port like DAI.
+
+---
+
+## Disclaimer
+This project was developed for educational and authorized lab experimentation in Computer & Network Security. Only test ARP spoofing attacks and defenses on networks and systems you own or have explicit permission to test.
+
+---
