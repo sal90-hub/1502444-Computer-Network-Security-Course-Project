@@ -37,7 +37,6 @@ Address Resolution Protocol (ARP, defined in RFC 826) maps IPv4 addresses to MAC
 ```bash
 sudo python3 arpguard.py
 ```
----
 
 Press Ctrl+C to stop monitoring cleanly.
 
